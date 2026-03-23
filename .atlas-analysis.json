@@ -1,0 +1,166 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "Graqle",
+  "projectDescription": "A CLI and Python SDK that scans any codebase into a knowledge graph, enabling architecture-aware AI reasoning with 14 LLM backends, 27 MCP tools, impact analysis, and confidence-scored answers.",
+  "theme": "palm",
+  "primaryColor": "#27b3a0",
+  "lightColor": "#1c736c",
+  "darkColor": "#0c1515",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/knowledge-graph",
+              "concepts/graph-of-agents",
+              "concepts/confidence-scores",
+              "concepts/drace-governance"
+            ]
+          },
+          {
+            "group": "CLI Reference",
+            "pages": [
+              "cli/overview",
+              "cli/scan",
+              "cli/run",
+              "cli/init",
+              "cli/impact",
+              "cli/preflight",
+              "cli/learn",
+              "cli/compile",
+              "cli/serve",
+              "cli/cloud"
+            ]
+          },
+          {
+            "group": "IDE Integration",
+            "pages": [
+              "ide/claude-code",
+              "ide/cursor",
+              "ide/vscode",
+              "ide/mcp-tools"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/graqle-yaml",
+              "configuration/llm-backends",
+              "configuration/routing"
+            ]
+          },
+          {
+            "group": "Plugins",
+            "pages": [
+              "plugins/phantom",
+              "plugins/scorch"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/first-scan",
+              "guides/impact-analysis",
+              "guides/team-knowledge-graph",
+              "guides/offline-airgapped"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/pricing",
+              "reference/security-privacy",
+              "reference/troubleshooting",
+              "reference/changelog"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SDK Reference",
+        "groups": [
+          {
+            "group": "Python SDK",
+            "pages": [
+              "sdk/overview",
+              "sdk/graqle-class",
+              "sdk/cogninode",
+              "sdk/cogniedge",
+              "sdk/reasoning-result"
+            ]
+          },
+          {
+            "group": "Backends",
+            "pages": [
+              "sdk/backends/overview",
+              "sdk/backends/anthropic",
+              "sdk/backends/openai",
+              "sdk/backends/ollama",
+              "sdk/backends/bedrock"
+            ]
+          },
+          {
+            "group": "REST API",
+            "pages": [
+              "api/overview",
+              "api/reason",
+              "api/context",
+              "api/learn",
+              "api/graph"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Scan any codebase into a persistent knowledge graph (Python, TypeScript, Go, Rust, Java, and more)",
+    "Graph-of-Agents reasoning: each module becomes an autonomous agent that debates and synthesizes answers",
+    "Impact analysis: trace the full blast radius of any code change",
+    "Preflight checks with DRACE governance scores across 5 dimensions",
+    "27 MCP tools for Claude Code, Cursor, VS Code, and Windsurf — zero workflow change",
+    "14 LLM backends including fully offline Ollama",
+    "Phantom plugin: real browser automation and 10-dimension website auditing",
+    "SCORCH plugin: UX friction auditing with Claude Vision (a11y, performance, SEO, security, brand)",
+    "Persistent institutional memory — lessons persist across sessions and new developers",
+    "Token reduction from 50,000 to 500 per query with same-quality answers"
+  ],
+  "publicApiSurface": [
+    "graq init",
+    "graq scan repo <path>",
+    "graq run <query>",
+    "graq impact <component>",
+    "graq preflight <action>",
+    "graq learn <fact>",
+    "graq compile",
+    "graq verify",
+    "graq serve",
+    "graq mcp serve",
+    "graq phantom audit <url>",
+    "graq scorch run",
+    "graq cloud push/pull",
+    "Graqle (Python class, formerly CogniGraph)",
+    "CogniNode",
+    "CogniEdge",
+    "Message",
+    "ReasoningResult",
+    "graq_context (MCP tool)",
+    "graq_reason (MCP tool)",
+    "graq_impact (MCP tool)",
+    "graq_preflight (MCP tool)",
+    "graq_learn (MCP tool)",
+    "graq_drace (MCP tool)",
+    "graq_gate (MCP tool)"
+  ]
+}
